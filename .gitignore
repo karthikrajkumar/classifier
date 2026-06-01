@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+artifacts/*.joblib
+!artifacts/.gitkeep
+*.egg-info/
+dist/
+build/
